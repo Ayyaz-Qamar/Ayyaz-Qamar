@@ -36,10 +36,11 @@ class AyyazQamar:
         self.name      = "Ayyaz Qamar"
         self.username  = "Ayyaz-Qamar"
         self.brand     = "ATYANZIA"
-        self.location  = "Rawalpindi, Pakistan 🇵🇰 (from Neelum Valley, Azad Kashmir)"
+        self.location  = "Muzaffarabad, Pakistan 🇵🇰 "
         self.education = "BS Artificial Intelligence — KFUEIT"
         self.roles     = [
             "AI / ML Engineer 🤖",
+            "Full Stack Developer🤖",
             "LLM & RAG Developer 🧠",
             "Python / FastAPI Backend Developer ⚙️",
             "Computer Vision Developer 👁️"
